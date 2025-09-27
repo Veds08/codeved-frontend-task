@@ -1,0 +1,102 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #d9eaff, #b0d4ff); /* Soft blue gradient background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background: #ffffff; /* White form box */
+    padding: 30px;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    border: 1px solid rgba(0, 102, 255, 0.2);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #0a3d62; /* Dark blue heading */
+    font-weight: 600;
+    font-size: 1.8em;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 500;
+    color: #333;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cce0ff;
+    border-radius: 10px;
+    font-size: 0.95em;
+    background: #f5faff; /* Light blue tinted input */
+    transition: border 0.3s ease, background 0.3s ease;
+}
+
+input:focus {
+    background: #ffffff;
+    border: 2px solid #3399ff; /* Stronger blue on focus */
+    outline: none;
+}
+
+.error {
+    color: #e74c3c;
+    font-size: 0.85em;
+    display: none;
+    margin-top: 4px;
+}
+
+.success-message {
+    color: #27ae60;
+    text-align: center;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, #3399ff, #66ccff); /* Blue gradient button */
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 1em;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #66ccff, #3399ff);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(51, 153, 255, 0.5); /* Glow effect */
+}
+
+@media screen and (max-width: 480px) {
+    .container {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 1.6em;
+    }
+}
